@@ -93,12 +93,12 @@
     ],
     "presets": [
       {
-        "label": "理想形84",
-        "code": "AAAAlQAAAJwAAAChzbAHAAEwAxgcBjAGwGwG"
+        "label": "理想形88",
+        "code": "AAAAlQAAAJwAAAChzbEDEAAwBhgcBjAGxGwG"
       },
       {
-        "label": "安め71",
-        "code": "AAAAlQAAAJwAAAChx7AHAAAwARgMBjAGYGwD"
+        "label": "安め72",
+        "code": "AAAAlQAAAJwAAAChzbEDAAAwARgMBjAEYGwD"
       }
     ],
     "comment": "趣味パ。よっぽどのことがない限り印でいい。",
@@ -115,14 +115,14 @@
     "presets": [
       {
         "label": "理想形82",
-        "code": "AAAAnAAAAKEAAACVUYAXbAbNaAAMAGAAOwwA"
+        "code": "AAAAnAAAAKEAAACVUYEHbAbNsAQMAGAAOwwA"
       },
       {
         "label": "安め58",
         "code": "AAAAnAAAAKEAAACVUMADHAbMSAAMAGAAOwYA"
       }
     ],
-    "comment": "スグハの火力割合的に、理想形に5で入れてるところよりアシスト効果優先でいい。",
+    "comment": "育成状況によってはスグハも1割前後の火力源になる。\nスグハの割合が低い場合はアシスト効果優先。",
     "element": "terra"
   },
   {
@@ -177,12 +177,12 @@
     ],
     "presets": [
       {
-        "label": "理想形87",
-        "code": "AAAAlQAAAJwAAABrzbADAAMwBhhsBmAGGGAG"
+        "label": "理想形83",
+        "code": "AAAAlQAAAJwAAABrzbEBkAAwBhhsBmAGGGAG"
       },
       {
-        "label": "安め70",
-        "code": "AAAAlQAAAJwAAABrzbAAgAYwBhgGBmADDGAG"
+        "label": "安め66",
+        "code": "AAAAlQAAAJwAAABrzbEAkAAwBhgGBmADDGAG"
       }
     ],
     "comment": "趣味パ。",
@@ -199,11 +199,11 @@
     "presets": [
       {
         "label": "理想形87",
-        "code": "AAAAlQAAAJwAAABrMAbA7AEwBhgdhmAGGGAG"
+        "code": "AAAAlQAAAJwAAABrMgbA7AAwBhgdhmAGGGAG"
       },
       {
         "label": "安め70",
-        "code": "AAAAlQAAAJwAAABrMAbAbAEwBhgGBmADDGAG"
+        "code": "AAAAlQAAAJwAAABrMgbAbAAwBhgGBmADDGAG"
       }
     ],
     "comment": "趣味パ。印パのティリア流用。",
