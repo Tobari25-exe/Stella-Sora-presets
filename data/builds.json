@@ -1,5 +1,26 @@
 [
   {
+    "id": "party_mxavu55q_2qzpy71yey",
+    "title": "3バラ火パ",
+    "characters": [
+      "チーシア",
+      "カエデ",
+      "ラール（聖夜）"
+    ],
+    "presets": [
+      {
+        "label": "理想形81",
+        "code": "AAAAjQAAAHkAAACeoDbHHADNgAMMAMIAGAwG"
+      },
+      {
+        "label": "安め68",
+        "code": "AAAAjQAAAHkAAACeoDbAHADNgAMGAMIADAwG"
+      }
+    ],
+    "comment": "アタッカー不在時のカエデ最適。\nチーシアが最も輝く場でもある。",
+    "element": "ignis"
+  },
+  {
     "id": "party_mxa8qyt0_41obfav1nc",
     "title": "カエデチーシア",
     "characters": [
@@ -30,12 +51,12 @@
     ],
     "presets": [
       {
-        "label": "理想形86",
-        "code": "AAAAhgAAAHkAAACeMAE7DDYwBtsWAMIBGAwG"
+        "label": "理想形85",
+        "code": "AAAAhgAAAHkAAACeMAE7DDYwBtsGAMIBGAwG"
       },
       {
-        "label": "安め69",
-        "code": "AAAAhgAAAHkAAACeMAEPBjYwBs8QAMIAGAwD"
+        "label": "安め68",
+        "code": "AAAAhgAAAHkAAACeMAEPBjYwBs8AAMIAGAwD"
       }
     ],
     "comment": "必殺主体のフユカだと、カエデ特化2も良さげ？",
@@ -51,12 +72,12 @@
     ],
     "presets": [
       {
-        "label": "理想形85",
-        "code": "AAAAcgAAAHkAAAB+MAYA7M7NsAMWAMwLGAGA"
+        "label": "理想形84",
+        "code": "AAAAcgAAAHkAAAB+MAYA7M7NsAMGAMwLGAGA"
       },
       {
-        "label": "安め73",
-        "code": "AAAAcgAAAHkAAAB+MAYg7AbHsAMQAMwBGAGA"
+        "label": "安め72",
+        "code": "AAAAcgAAAHkAAAB+MAYg7AbHsAMAAMwBGAGA"
       }
     ],
     "comment": "聖夜ラール無凸とか餅なしとかなら多分こっちの方が強い。",
@@ -72,12 +93,12 @@
     ],
     "presets": [
       {
-        "label": "理想形83",
-        "code": "AAAAcgAAAHkAAACeMAYA7M7NsAMWAMIBGAwG"
+        "label": "理想形82",
+        "code": "AAAAcgAAAHkAAACeMAYA7M7NsAMGAMIBGAwG"
       },
       {
-        "label": "安め70",
-        "code": "AAAAcgAAAHkAAACeMAYg7AbHsAMQAMIAGAwD"
+        "label": "安め69",
+        "code": "AAAAcgAAAHkAAACeMAYg7AbHsAMAAMIAGAwD"
       }
     ],
     "comment": "ラールの必要素質が少ないので組みやすい。\nラールが育ってるならフローラより強そう。",
