@@ -1,5 +1,89 @@
 [
   {
+    "id": "party_mxa8qyt0_41obfav1nc",
+    "title": "カエデチーシア",
+    "characters": [
+      "チーシア",
+      "カエデ",
+      "フローラ"
+    ],
+    "presets": [
+      {
+        "label": "理想形87",
+        "code": "AAAAjQAAAHkAAAB+oDbHHADNgAMMAMwOGAGA"
+      },
+      {
+        "label": "安め68",
+        "code": "AAAAjQAAAHkAAAB+oDZjFgDNgAMGAMYBGAGA"
+      }
+    ],
+    "comment": "趣味パ。\nとは言いつつ他を持ってないならこれを組むことになる。",
+    "element": "ignis"
+  },
+  {
+    "id": "party_mxa7j0ho_d6qowsc8bh",
+    "title": "カエラル型フユカ",
+    "characters": [
+      "フユカ",
+      "カエデ",
+      "ラール（聖夜）"
+    ],
+    "presets": [
+      {
+        "label": "理想形86",
+        "code": "AAAAhgAAAHkAAACeMAE7DDYwBtsWAMIBGAwG"
+      },
+      {
+        "label": "安め69",
+        "code": "AAAAhgAAAHkAAACeMAEPBjYwBs8QAMIAGAwD"
+      }
+    ],
+    "comment": "必殺主体のフユカだと、カエデ特化2も良さげ？",
+    "element": "ignis"
+  },
+  {
+    "id": "party_mxa6p19m_oqdgbifjsd",
+    "title": "カエフロ型シャトン",
+    "characters": [
+      "シャトン",
+      "カエデ",
+      "フローラ"
+    ],
+    "presets": [
+      {
+        "label": "理想形85",
+        "code": "AAAAcgAAAHkAAAB+MAYA7M7NsAMWAMwLGAGA"
+      },
+      {
+        "label": "安め73",
+        "code": "AAAAcgAAAHkAAAB+MAYg7AbHsAMQAMwBGAGA"
+      }
+    ],
+    "comment": "聖夜ラール無凸とか餅なしとかなら多分こっちの方が強い。",
+    "element": "ignis"
+  },
+  {
+    "id": "party_mxa6b9a2_8wkfchwbb8",
+    "title": "カエラル型シャトン",
+    "characters": [
+      "シャトン",
+      "カエデ",
+      "ラール（聖夜）"
+    ],
+    "presets": [
+      {
+        "label": "理想形83",
+        "code": "AAAAcgAAAHkAAACeMAYA7M7NsAMWAMIBGAwG"
+      },
+      {
+        "label": "安め70",
+        "code": "AAAAcgAAAHkAAACeMAYg7AbHsAMQAMIAGAwD"
+      }
+    ],
+    "comment": "ラールの必要素質が少ないので組みやすい。\nラールが育ってるならフローラより強そう。",
+    "element": "ignis"
+  },
+  {
     "id": "party_mwmf1466_6s03ql0qhh",
     "title": "主力チーシア",
     "characters": [

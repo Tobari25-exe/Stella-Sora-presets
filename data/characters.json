@@ -317,5 +317,14 @@
     "zhHantName": "卡娜絲",
     "koName": "카나체",
     "element": "ventus"
+  },
+  {
+    "name": "カエデ",
+    "image": "images/カエデ.webp",
+    "enName": "Kaede",
+    "zhHansName": "枫",
+    "zhHantName": "楓",
+    "koName": "카에데",
+    "element": "ignis"
   }
 ]
