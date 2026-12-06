@@ -21,27 +21,6 @@
     "element": "ignis"
   },
   {
-    "id": "party_mxa8qyt0_41obfav1nc",
-    "title": "カエデチーシア",
-    "characters": [
-      "チーシア",
-      "カエデ",
-      "フローラ"
-    ],
-    "presets": [
-      {
-        "label": "理想形87",
-        "code": "AAAAjQAAAHkAAAB+oDbHHADNgAMMAMwOGAGA"
-      },
-      {
-        "label": "安め68",
-        "code": "AAAAjQAAAHkAAAB+oDZjFgDNgAMGAMYBGAGA"
-      }
-    ],
-    "comment": "趣味パ。とは言いつつ普通に実用レベル。\n他を持ってないならこれを組むことになる。",
-    "element": "ignis"
-  },
-  {
     "id": "party_mxa7j0ho_d6qowsc8bh",
     "title": "カエラル型フユカ",
     "characters": [
