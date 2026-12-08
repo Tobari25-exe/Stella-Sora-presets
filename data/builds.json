@@ -10,14 +10,14 @@
     "presets": [
       {
         "label": "理想形81",
-        "code": "調整中"
+        "code": "AAAAjQAAAHkAAACeMDbAHADNsAMMAMIAwBwG"
       },
       {
-        "label": "安め68",
-        "code": "調整中"
+        "label": "安め66",
+        "code": "AAAAjQAAAHkAAACeMDZgHADNmAMGAMIAIAwG"
       }
     ],
-    "comment": "アタッカー不在時のカエデ最適。\nチーシアが最も輝く場でもある。",
+    "comment": "アタッカー不在時のカエデ最適。\n趣味パのつもりが思ったよりガチだった。\n属性ダメとスキルダメ盛れるアシスト効果が大事。",
     "element": "ignis"
   },
   {
@@ -30,12 +30,12 @@
     ],
     "presets": [
       {
-        "label": "理想形85",
-        "code": "AAAAhgAAAHkAAACeMAE7DDYwBtsGAMIBGAwG"
+        "label": "理想形84",
+        "code": "AAAAhgAAAHkAAACeMAE7DDbNsAMGAMIAGAwG"
       },
       {
-        "label": "安め68",
-        "code": "AAAAhgAAAHkAAACeMAEPBjYwBs8AAMIAGAwD"
+        "label": "安め67",
+        "code": "AAAAhgAAAHkAAACeMAEHAjbNsAMAAMIAGAwD"
       }
     ],
     "comment": "必殺主体のフユカだと、カエデ特化2で良さげ...？",
