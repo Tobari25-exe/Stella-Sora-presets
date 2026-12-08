@@ -22,7 +22,7 @@
   },
   {
     "id": "party_mxa7j0ho_d6qowsc8bh",
-    "title": "カエラル型フユカ",
+    "title": "必殺型フユカ＆スキル型カエデ",
     "characters": [
       "フユカ",
       "カエデ",
@@ -38,7 +38,7 @@
         "code": "AAAAhgAAAHkAAACeMAEHAjbNsAMAAMIAGAwD"
       }
     ],
-    "comment": "必殺主体のフユカだと、カエデ特化2で良さげ...？",
+    "comment": "一旦は既存のフユカラールにカエデを入れた形で。",
     "element": "ignis"
   },
   {
