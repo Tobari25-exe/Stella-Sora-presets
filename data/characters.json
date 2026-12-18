@@ -326,5 +326,14 @@
     "zhHantName": "楓",
     "koName": "카에데",
     "element": "ignis"
+  },
+  {
+    "name": "レイセン",
+    "image": "images/レイセン.webp",
+    "enName": "Ridge",
+    "zhHansName": "岭川",
+    "zhHantName": "嶺川",
+    "koName": "레이센",
+    "element": "terra"
   }
 ]

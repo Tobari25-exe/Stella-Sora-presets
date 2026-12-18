@@ -1,5 +1,26 @@
 [
   {
+    "id": "party_mxt79r7p_ngf0kcwqpe",
+    "title": "スグハ主力",
+    "characters": [
+      "スグハ",
+      "ナズナ",
+      "レイセン"
+    ],
+    "presets": [
+      {
+        "label": "理想形88",
+        "code": "AAAAoQAAAJwAAAB0zbADAkYwBhhsBjGBIGwA"
+      },
+      {
+        "label": "安め64",
+        "code": "AAAAoQAAAJwAAAB0zbABgAMwBhgWBjDAAGYA"
+      }
+    ],
+    "comment": "趣味パ。",
+    "element": "terra"
+  },
+  {
     "id": "party_mxavu55q_2qzpy71yey",
     "title": "3バラ火パ",
     "characters": [
