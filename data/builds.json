@@ -1,5 +1,26 @@
 [
   {
+    "id": "party_mxt8p9p3_7v1dzpien7",
+    "title": "地印の相方",
+    "characters": [
+      "テレサ",
+      "コゼット",
+      "スグハ"
+    ],
+    "presets": [
+      {
+        "label": "理想形70",
+        "code": "AAAAfwAAAI4AAAChUDYgEDAxhgAQADAGxGwG"
+      },
+      {
+        "label": "安め53",
+        "code": "AAAAfwAAAI4AAAChUDYgEBgwwwAAADAGwGYD"
+      }
+    ],
+    "comment": "地属性オンリーで2面作らなきゃいけなくなったので、ティリア地印以外で組まれた謎編成。",
+    "element": "terra"
+  },
+  {
     "id": "party_mxt79r7p_ngf0kcwqpe",
     "title": "スグハ主力",
     "characters": [
