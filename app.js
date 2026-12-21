@@ -3,6 +3,7 @@
 const $ = id => document.getElementById(id);
 const ui = {
   list: $('build-list'), empty: $('empty-state'), emptyMessage: $('empty-message'),
+  introBody: $('intro-body'), creatorSpace: $('creator-space'), introToggle: $('intro-toggle'), introToggleLabel: $('intro-toggle-label'),
   error: $('error-state'), count: $('count'), toast: $('toast'), search: $('search-input'), elementFilter: $('element-filter'),
 };
 const translations = {
@@ -12,8 +13,11 @@ const translations = {
     intro: '個人的に使っているプリセットコードを蓄積してるサイトです。\nあくまでも1ユーザが組んだだけのものなので、最適解という保証はありません。\nまぁそれなりに戦えるものにはなっていると思います。\n参考程度にお使いください。',
     codeNotice: 'プリセットコードは予告なく変更する可能性があります。',
     wantedNotice: '指名手配想定です。\n優先度の高い素質は安め編成との差分で見てください。',
+    lostRecordNotice: 'ロスレコについては\n人によって手持ちに差があり過ぎる＆後続で最適が変わり続けるので\n組み込む予定はないです。',
+    aboutHeading: '概要と注意事項', collapseIntro: '折りたたむ', expandIntro: '展開する', creatorCredit: '生産者表示',
     disclaimer: '※日本語以外はAI翻訳なので、間違ってるかもです。',
-    contact: '何かご意見あればXまで。',
+    contact: '何かご意見・ご要望あればXまで。',
+    youtubeNotice: 'Youtubeでは、指名手配のプレイ映像や\n巡遊者性能の簡単なまとめ動画などを投稿しています。\n具体的な記録や徽章についてはそっちで見れます。',
     heading: '編成・プリセット一覧', searchLabel: '編成名・キャラクター名・属性で検索',
     searchPlaceholder: '編成名・キャラ名・属性で検索', countUnit: '件',
     noBuilds: '編成はまだ登録されていません', noMatches: '一致する編成がありません',
@@ -28,8 +32,11 @@ const translations = {
     intro: 'This site is a collection of preset codes I use myself.\nThey\'re teams I\'ve put together as just one player, so I can\'t promise they\'re the best possible setups.\nStill, I think they hold up reasonably well in actual play.\nFeel free to use them as a reference.',
     codeNotice: 'Preset codes may change without prior notice.',
     wantedNotice: 'These builds are intended for Wanted missions.\nTo identify the higher-priority talents, compare each build with its budget version.',
+    lostRecordNotice: 'I don’t plan to include Runic Discs in these builds.\nPlayers’ collections vary too widely.\nThe best setup will also keep changing as new discs are released.',
+    aboutHeading: 'Overview & Notes', collapseIntro: 'Collapse', expandIntro: 'Expand', creatorCredit: 'Creator credit',
     disclaimer: '※ Everything other than the Japanese text is AI-translated, so there may be mistakes.',
-    contact: 'If you have any thoughts or suggestions, feel free to reach out on X.',
+    contact: 'If you have any feedback or requests, feel free to reach out on X.',
+    youtubeNotice: 'On YouTube, I share Wanted Bounty gameplay\nand short videos summarizing Trekker performance.\nYou can see the specific Records and Emblems I use there.',
     heading: 'Teams & Presets', searchLabel: 'Search teams, characters or elements',
     searchPlaceholder: 'Search teams, characters or elements', countUnit: 'teams',
     noBuilds: 'No teams available yet', noMatches: 'No matching teams',
@@ -44,8 +51,11 @@ const translations = {
     intro: '这个网站主要用来整理我自己平时使用的预设代码。\n这些队伍都只是我个人搭配的，不一定是最优解。\n不过我觉得实战表现还算不错。\n大家可以拿来参考一下。',
     codeNotice: '预设代码可能随时调整，恕不另行通知。',
     wantedNotice: '这些编队以通缉任务为前提。\n想了解哪些天赋优先级更高，请对照低成本编队，查看两者的差异。',
+    lostRecordNotice: '暂不计划将秘纹唱片纳入编队配置。\n每位玩家持有的秘纹唱片差异太大。\n随着新唱片不断推出，最优搭配也会持续变化。',
+    aboutHeading: '概述与注意事项', collapseIntro: '收起', expandIntro: '展开', creatorCredit: '制作者展示',
     disclaimer: '※ 除日语外，其他语言的内容均由 AI 翻译，可能会有不准确的地方。',
-    contact: '如果有任何意见或建议，欢迎来 X 上找我。',
+    contact: '如果有任何意见或需求，欢迎来 X 上找我。',
+    youtubeNotice: '我会在 YouTube 上发布通缉任务的实战录像\n以及旅人性能的简要介绍等视频。\n具体的记录和纹章可以在那里查看。',
     heading: '队伍与预设代码', searchLabel: '搜索队伍、角色或属性',
     searchPlaceholder: '搜索队伍、角色或属性', countUnit: '组',
     noBuilds: '尚未添加队伍', noMatches: '没有符合条件的队伍',
@@ -60,8 +70,11 @@ const translations = {
     intro: '這個網站主要用來整理我自己平常使用的預設代碼。\n這些隊伍都只是我個人搭配的，不一定是最佳配置。\n不過我覺得實戰表現還算不錯。\n歡迎大家作為參考。',
     codeNotice: '預設代碼可能隨時調整，恕不另行通知。',
     wantedNotice: '這些編隊以通緝任務為前提。\n想了解哪些天賦的優先級較高，請對照低成本編隊，查看兩者的差異。',
+    lostRecordNotice: '暫不打算將祕紋納入編隊配置。\n每位玩家持有的祕紋差異太大。\n隨著新祕紋陸續推出，最佳搭配也會不斷改變。',
+    aboutHeading: '概要與注意事項', collapseIntro: '收合', expandIntro: '展開', creatorCredit: '製作者展示',
     disclaimer: '※ 除日文外，其他語言的內容均由 AI 翻譯，可能會有不準確的地方。',
-    contact: '如果有任何意見或建議，歡迎到 X 上找我。',
+    contact: '如果有任何意見或需求，歡迎到 X 上找我。',
+    youtubeNotice: '我會在 YouTube 上發布通緝任務的實戰影片\n以及旅人性能的簡要介紹等影片。\n具體的紀錄和紋章可以在那裡查看。',
     heading: '隊伍與預設代碼', searchLabel: '搜尋隊伍、角色或屬性',
     searchPlaceholder: '搜尋隊伍、角色或屬性', countUnit: '組',
     noBuilds: '尚未新增隊伍', noMatches: '找不到符合的隊伍',
@@ -76,8 +89,11 @@ const translations = {
     intro: '제가 평소에 사용하는 프리셋 코드를 모아 둔 사이트입니다.\n어디까지나 한 명의 유저가 직접 짠 조합이라 최적의 편성이라고 장담할 수는 없습니다.\n그래도 실전에서 어느 정도는 충분히 쓸 만하다고 생각합니다.\n가볍게 참고해 주세요.',
     codeNotice: '프리셋 코드는 사전 안내 없이 변경될 수 있습니다.',
     wantedNotice: '지명수배 콘텐츠를 기준으로 한 편성입니다.\n우선순위가 높은 소질은 저비용 편성과의 차이를 참고해 주세요.',
+    lostRecordNotice: '레코드는 편성에 포함할 계획이 없습니다.\n유저마다 보유 현황의 차이가 너무 크고\n새로운 레코드가 나올 때마다 최적의 조합도 계속 바뀌기 때문입니다.',
+    aboutHeading: '개요 및 주의사항', collapseIntro: '접기', expandIntro: '펼치기', creatorCredit: '제작자 표시',
     disclaimer: '※ 일본어를 제외한 내용은 AI로 번역했기 때문에 잘못된 부분이 있을 수 있습니다.',
-    contact: '의견이나 제안이 있으시면 X로 편하게 연락해 주세요.',
+    contact: '의견이나 요청 사항이 있으시면 X로 편하게 연락해 주세요.',
+    youtubeNotice: 'YouTube에는 지명수배 플레이 영상이나\n여행가 성능을 간단히 정리한 영상 등을 올리고 있습니다.\n구체적인 기록과 배지는 그쪽에서 확인하실 수 있습니다.',
     heading: '파티 및 프리셋 목록', searchLabel: '파티 이름, 캐릭터 또는 속성 검색',
     searchPlaceholder: '파티 / 캐릭터 / 속성 검색', countUnit: '개',
     noBuilds: '등록된 파티가 없습니다', noMatches: '검색 결과가 없습니다',
@@ -87,8 +103,8 @@ const translations = {
     pageTitle: '파티 목록 | 스텔라 소라',
   },
 };
-const state = { builds: [], characters: new Map(), elements: new Map(), notices: null, search: '', element: '', lang: 'ja' };
-const noticeKeys = new Set(['intro', 'codeNotice', 'wantedNotice', 'disclaimer', 'contact']);
+const state = { builds: [], characters: new Map(), elements: new Map(), notices: null, search: '', element: '', lang: 'ja', introCollapsed: false };
+const noticeKeys = new Set(['intro', 'codeNotice', 'wantedNotice', 'lostRecordNotice', 'disclaimer', 'contact', 'youtubeNotice']);
 let toastTimer;
 
 function element(tag, className, text) {
@@ -189,11 +205,12 @@ function buildCard(build) {
     badge.dataset.element = build.element;
     heading.append(badge);
   }
-  card.append(heading);
+  const summary = element('div', 'build-summary');
+  summary.append(heading);
   if (typeof build.comment === 'string' && build.comment.trim()) {
-    card.append(element('p', 'build-comment', build.comment.trim()));
+    summary.append(element('p', 'build-comment', build.comment.trim()));
   }
-  card.append(characters, presets);
+  card.append(summary, characters, presets);
   return card;
 }
 function validBuild(build) {
@@ -253,6 +270,20 @@ function updateElementFilter() {
   ui.elementFilter.setAttribute('aria-label', t('elementFilter'));
   syncElementFilter();
 }
+const INTRO_STORAGE_KEY = 'stella-intro-collapsed';
+function syncIntro() {
+  ui.introBody.hidden = state.introCollapsed;
+  ui.creatorSpace.hidden = state.introCollapsed;
+  ui.introToggle.setAttribute('aria-expanded', String(!state.introCollapsed));
+  ui.introToggleLabel.textContent = t(state.introCollapsed ? 'expandIntro' : 'collapseIntro');
+}
+try { state.introCollapsed = localStorage.getItem(INTRO_STORAGE_KEY) === 'true'; } catch { /* storage may be unavailable */ }
+syncIntro();
+ui.introToggle.addEventListener('click', () => {
+  state.introCollapsed = !state.introCollapsed;
+  syncIntro();
+  try { localStorage.setItem(INTRO_STORAGE_KEY, String(state.introCollapsed)); } catch { /* storage may be unavailable */ }
+});
 function setLanguage(lang) {
   if (!translations[lang]) return;
   state.lang = lang;
@@ -266,6 +297,7 @@ function setLanguage(lang) {
   for (const node of document.querySelectorAll('[data-i18n-aria]')) {
     node.setAttribute('aria-label', t(node.dataset.i18nAria));
   }
+  syncIntro();
   ui.search.placeholder = t('searchPlaceholder');
   updateElementFilter();
   for (const button of document.querySelectorAll('[data-lang]')) {

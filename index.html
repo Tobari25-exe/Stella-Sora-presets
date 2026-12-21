@@ -31,19 +31,49 @@
     </header>
 
     <section class="site-intro" aria-label="サイトのご案内" data-i18n-aria="aboutLabel">
-      <p class="intro-main" data-i18n="intro">個人的に使っているプリセットコードを蓄積してるサイトです。
+      <div class="intro-content">
+        <div class="intro-header">
+          <h2 id="intro-heading" data-i18n="aboutHeading">概要と注意事項</h2>
+          <button type="button" id="intro-toggle" class="intro-toggle" aria-controls="intro-body creator-space" aria-expanded="true">
+            <span id="intro-toggle-label">折りたたむ</span><span class="intro-toggle-chevron" aria-hidden="true"></span>
+          </button>
+        </div>
+        <div id="intro-body" class="intro-body">
+          <div class="intro-text">
+            <p class="intro-main" data-i18n="intro">個人的に使っているプリセットコードを蓄積してるサイトです。
 あくまでも1ユーザが組んだだけのものなので、最適解という保証はありません。
 まぁそれなりに戦えるものにはなっていると思います。
 参考程度にお使いください。</p>
-      <p class="intro-code-notice" data-i18n="codeNotice">プリセットコードは予告なく変更する可能性があります。</p>
-      <p class="intro-wanted-notice" data-i18n="wantedNotice">指名手配想定です。
+            <p class="intro-code-notice" data-i18n="codeNotice">プリセットコードは予告なく変更する可能性があります。</p>
+            <p class="intro-wanted-notice" data-i18n="wantedNotice">指名手配想定です。
 優先度の高い素質は安め編成との差分で見てください。</p>
-      <p class="intro-disclaimer" data-i18n="disclaimer">※日本語以外はAI翻訳なので、間違ってるかもです。</p>
-      <p class="intro-contact" data-i18n="contact">何かご意見あればXまで。</p>
-      <nav class="social-links" aria-label="SNSリンク" data-i18n-aria="socialLabel">
-        <a href="https://x.com/Tobari25_exe" target="_blank" rel="noopener noreferrer">X (Twitter) <span aria-hidden="true">↗</span></a>
-        <a href="https://www.youtube.com/@tobari25" target="_blank" rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a>
-      </nav>
+            <p class="intro-lost-record-notice" data-i18n="lostRecordNotice">ロスレコについては
+人によって手持ちに差があり過ぎる＆後続で最適が変わり続けるので
+組み込む予定はないです。</p>
+            <p class="intro-disclaimer" data-i18n="disclaimer">※日本語以外はAI翻訳なので、間違ってるかもです。</p>
+            <p class="intro-contact" data-i18n="contact">何かご意見・ご要望あればXまで。</p>
+            <p class="intro-youtube-notice" data-i18n="youtubeNotice">Youtubeでは、指名手配のプレイ映像や
+巡遊者性能の簡単なまとめ動画などを投稿しています。
+具体的な記録や徽章についてはそっちで見れます。</p>
+          </div>
+        </div>
+        <nav class="social-links" aria-label="SNSリンク" data-i18n-aria="socialLabel">
+          <div class="social-x">
+            <img class="social-icon" src="./assets/creator-icon.webp" alt="" decoding="async" width="1126" height="1147">
+            <a href="https://x.com/Tobari25_exe" target="_blank" rel="noopener noreferrer">X (Twitter) <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="social-youtube">
+            <a href="https://www.youtube.com/@tobari25" target="_blank" rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a>
+            <span class="creator-name">常夜 帳 -Tokoyo Tobari-</span>
+          </div>
+        </nav>
+      </div>
+      <div id="creator-space" class="creator-space">
+        <figure class="creator-credit">
+          <div class="creator-slot"><div class="creator-frame"><img src="./assets/creator-portrait.webp" alt="" decoding="async" width="1287" height="1222"></div></div>
+          <figcaption data-i18n="creatorCredit">生産者表示</figcaption>
+        </figure>
+      </div>
     </section>
 
     <div class="toolbar">

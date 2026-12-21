@@ -14,18 +14,44 @@ body { min-height: 100vh; margin: 0; color: var(--ink); background: linear-gradi
 button, input { font: inherit; }
 button { cursor: pointer; }
 [hidden] { display: none !important; }
-.container { width: min(1060px, calc(100% - 40px)); margin: 0 auto; padding: 56px 0 92px; }
+.container { width: min(1480px, calc(100% - 40px)); margin: 0 auto; padding: 56px 0 92px; }
 .page-header { display: flex; align-items: center; gap: 17px; margin-bottom: 38px; }
 .brand-mark { width: 56px; height: 56px; display: grid; place-items: center; font-size: 27px; border: 1px solid #cde5f4; border-radius: 17px; background: #fff; color: var(--primary); box-shadow: 0 4px 16px #bbddeb4a; }
 h1 { margin: 0; font-size: clamp(22px, 3vw, 29px); letter-spacing: .025em; font-weight: 800; }
-.site-intro { margin: -10px 0 30px; padding: 22px 25px; background: #fff; border: 1px solid #a9ccdf; border-left: 4px solid #5093b8; border-radius: 14px; font-family: inherit; font-size: 13px; font-weight: 400; line-height: 1.9; color: #1d3446; box-shadow: 0 4px 14px #6d9cba1b; }
-.intro-main { margin: 0 0 15px; white-space: pre-line; }
-.intro-code-notice { margin: 0 0 12px; }
-.intro-disclaimer { margin: 0 0 18px; }
-.intro-contact { margin: 0 0 10px; }
-.site-intro p { white-space: pre-line; overflow-wrap: anywhere; }
-.social-links { display: flex; flex-wrap: wrap; gap: 9px; }
-.social-links a { display: inline-flex; align-items: center; gap: 7px; padding: 7px 13px; background: #fff; border: 1px solid #cce5f2; border-radius: 9px; color: #2e7fa8; font-size: inherit; line-height: inherit; font-weight: inherit; text-decoration: none; }
+.site-intro { display: flex; align-items: stretch; margin: -10px 0 30px; padding: 22px 25px; background: #fff; border: 1px solid #a9ccdf; border-left: 4px solid #5093b8; border-radius: 14px; font-family: inherit; font-size: 13px; font-weight: 400; line-height: 1.6; color: #1d3446; box-shadow: 0 4px 14px #6d9cba1b; }
+.intro-header { display: flex; justify-content: flex-start; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 12px; }
+.intro-header h2 { margin: 0; font-size: 17px; line-height: 1.5; font-weight: 800; }
+.intro-toggle { display: inline-flex; align-items: center; justify-content: center; gap: 9px; flex-shrink: 0; min-height: 36px; padding: 5px 12px; border: 1px solid #cce5f2; border-radius: 9px; color: #2e7fa8; background: #fff; }
+.intro-toggle:hover { background: #e8f6fd; border-color: #95cbe4; }
+.intro-toggle:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+.intro-toggle-chevron { width: 8px; height: 8px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(225deg); margin-top: 4px; }
+.intro-toggle[aria-expanded="false"] .intro-toggle-chevron { transform: rotate(45deg); margin-top: -4px; }
+/* Size the explanation column by its longest authored line (or link row).
+   The growing second column receives the actual leftover space, not a fixed
+   fraction of the viewport. Its full height follows the whole left column. */
+.intro-content { flex: 0 1 auto; width: max-content; max-width: 100%; min-width: 0; }
+.intro-body { margin-bottom: 10px; }
+.intro-text { min-width: 0; }
+.creator-space { position: relative; flex: 1 0 0; min-width: 0; min-height: 0; container: creator-space / size; }
+/* The portrait does not participate in sizing the paragraph or the panel. */
+.creator-credit { position: absolute; inset: 0 0 0 18px; display: none; grid-template-rows: minmax(0, 1fr) auto; justify-items: center; gap: 6px; margin: 0; min-width: 0; min-height: 0; }
+.creator-slot { display: grid; place-items: center; width: 100%; height: 100%; min-width: 0; min-height: 0; container-type: size; }
+.creator-frame { width: min(100cqw, 100cqh); aspect-ratio: 1; border: 2px solid #cbbce0; border-radius: 50%; overflow: hidden; background: #f0e8fa; }
+.creator-frame img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center top; transform: scale(1.06); transform-origin: center top; }
+.creator-credit figcaption { font-size: 14px; color: var(--muted); white-space: nowrap; }
+/* Show only when the actual remaining area can fit a readable portrait and
+   caption. This also adapts to language changes, custom notices, and zoom. */
+@container creator-space (min-width: 128px) and (min-height: 100px) {
+  .creator-credit { display: grid; }
+}
+.intro-text p { margin: 0 0 7px; white-space: pre-line; overflow-wrap: anywhere; }
+.intro-text p:last-child { margin-bottom: 0; }
+.social-links { --social-height: 41px; display: flex; align-items: center; flex-wrap: wrap; gap: 9px; }
+.social-x, .social-youtube { display: inline-flex; align-items: center; gap: 9px; }
+.social-youtube { flex-wrap: wrap; max-width: 100%; }
+.creator-name { font-weight: 750; color: var(--muted); overflow-wrap: anywhere; }
+.social-icon { height: var(--social-height); width: var(--social-height); border-radius: 9px; display: block; object-fit: cover; object-position: center top; }
+.social-links a { height: var(--social-height); display: inline-flex; align-items: center; gap: 7px; padding: 0 13px; background: #fff; border: 1px solid #cce5f2; border-radius: 9px; color: #2e7fa8; font-size: inherit; line-height: inherit; font-weight: inherit; text-decoration: none; }
 .social-links a:hover { background: #e8f6fd; border-color: #95cbe4; }
 .social-links a:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
 .toolbar { display: flex; align-items: center; gap: 18px; margin-bottom: 25px; }
@@ -35,8 +61,15 @@ h1 { margin: 0; font-size: clamp(22px, 3vw, 29px); letter-spacing: .025em; font-
 .search-wrap input::placeholder { color: #98b0c0; }
 .count { white-space: nowrap; color: var(--muted); font-size: 12px; }
 .count strong { font-size: 16px; color: #40647d; font-variant-numeric: tabular-nums; }
-.build-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; }
-.build-card { padding: 23px; min-width: 0; background: #fff; border: 1px solid #d5e8f4; border-radius: 17px; box-shadow: 0 7px 24px #9dc8db20; }
+.build-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
+@media (min-width: 1280px) { .build-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.build-card { display: flex; flex-direction: column; padding: 23px; min-width: 0; background: #fff; border: 1px solid #d5e8f4; border-radius: 17px; box-shadow: 0 7px 24px #9dc8db20; }
+.build-summary { display: flow-root; flex: 1 1 auto; min-width: 0; }
+/* Each visual row gets shared summary, portrait and preset tracks. No fixed comment height:
+   each row sizes itself to its own tallest card, after filtering or resizing as well. */
+@supports (grid-template-rows: subgrid) {
+  .build-card { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; }
+}
 .build-title { font-size: 17px; line-height: 1.5; font-weight: 800; margin: 0 0 20px; overflow-wrap: anywhere; }
 .build-comment { margin: -7px 0 18px; color: #2d4557; font-size: 12px; line-height: 1.75; white-space: pre-wrap; overflow-wrap: anywhere; }
 .characters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 13px; }
@@ -48,10 +81,10 @@ h1 { margin: 0; font-size: clamp(22px, 3vw, 29px); letter-spacing: .025em; font-
 .portrait-fallback { display: grid; place-items: center; position: absolute; inset: 0; color: #7aa6bc; font-size: 22px; font-weight: 800; }
 .character figcaption { margin-top: 8px; font-size: 12px; font-weight: 750; overflow-wrap: anywhere; line-height: 1.5; }
 .presets { margin-top: 19px; padding-top: 18px; border-top: 1px solid #e1eff6; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 11px; }
-.preset { min-width: 0; padding: 12px; background: var(--soft); border: 1px solid #ddebf5; border-radius: 11px; }
+.preset { display: flex; flex-direction: column; min-width: 0; padding: 12px; background: var(--soft); border: 1px solid #ddebf5; border-radius: 11px; }
 .preset-label { display: block; margin-bottom: 7px; font-size: 11px; font-weight: 800; color: #4d83a5; overflow-wrap: anywhere; }
 .preset-code { display: block; font: 12px/1.5 ui-monospace, Consolas, monospace; color: #3c5265; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; margin-bottom: 10px; }
-.copy-button { width: 100%; border: 1px solid #c9e3f3; background: white; color: #3386b2; font-size: 12px; font-weight: 800; border-radius: 8px; padding: 8px 12px; transition: .15s ease; }
+.copy-button { margin-top: auto; width: 100%; border: 1px solid #c9e3f3; background: white; color: #3386b2; font-size: 12px; font-weight: 800; border-radius: 8px; padding: 8px 12px; transition: .15s ease; }
 .copy-button:hover { background: #e2f3fd; border-color: #8fc8e5; }
 .copy-button:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
 .copy-button.is-copied { border-color: #a0dbcb; background: #e5f8f1; color: #25745c; }
@@ -61,7 +94,7 @@ h1 { margin: 0; font-size: clamp(22px, 3vw, 29px); letter-spacing: .025em; font-
 .toast { position: fixed; left: 50%; bottom: 30px; transform: translate(-50%, 12px); border-radius: 10px; background: #23495e; color: white; font-size: 12px; padding: 12px 20px; opacity: 0; pointer-events: none; transition: .2s; box-shadow: 0 8px 30px #446b7d38; }
 .toast.visible { opacity: 1; transform: translate(-50%,0); }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
-@media (max-width: 700px) { .site-intro { margin: -7px 0 24px; padding: 17px 18px; font-size: 12px; } .container { width: min(510px, calc(100% - 30px)); padding: 36px 0 64px; } .page-header { margin-bottom: 30px; } .brand-mark { width: 47px; height: 47px; font-size: 23px; border-radius: 13px; } .build-grid { grid-template-columns: 1fr; gap: 15px; } .build-card { padding: 17px; } .characters { gap: 9px; } .toolbar { margin-bottom: 18px; } }
+@media (max-width: 700px), (max-width: 950px) and (hover: none) and (pointer: coarse) { .social-links { --social-height: 38px; } .intro-header h2 { font-size: 15px; } .intro-toggle { padding-inline: 9px; } .site-intro { margin: -7px 0 24px; padding: 17px 18px; font-size: 12px; } .container { width: min(510px, calc(100% - 30px)); padding: 36px 0 64px; } .page-header { margin-bottom: 30px; } .brand-mark { width: 47px; height: 47px; font-size: 23px; border-radius: 13px; } .build-grid { grid-template-columns: 1fr; gap: 15px; } .build-card { padding: 17px; } .characters { gap: 9px; } .toolbar { margin-bottom: 18px; } }
 @media (max-width: 360px) { .character figcaption { font-size: 11px; } .presets { gap: 7px; } .preset { padding: 9px; } .copy-button { padding: 8px 5px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0s !important; } }
 
@@ -97,4 +130,3 @@ h1 { margin: 0; font-size: clamp(22px, 3vw, 29px); letter-spacing: .025em; font-
 .build-card[data-element="ventus"] { background: #f0faf4; border-color: #c5e8d3; }
 .build-card[data-element="lux"] { background: #fffbe3; border-color: #ebd778; }
 .build-card[data-element="umbra"] { background: #f8f3ff; border-color: #ded1ee; }
-.intro-wanted-notice { margin: 0 0 12px; }
