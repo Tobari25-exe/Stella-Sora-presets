@@ -335,5 +335,19 @@
     "zhHantName": "嶺川",
     "koName": "레이센",
     "element": "terra"
+  },
+  {
+    "name": "ナズナ（聖夜）",
+    "image": "images/ナズナ（聖夜）.webp",
+    "enName": "Snowish Nazuna",
+    "zhHansName": "小禾（圣夜）",
+    "zhHantName": "聖夜小禾",
+    "koName": "나즈나(이브)",
+    "jaSearchAliases": [
+      "せいや",
+      "ナズナ（せいや）",
+      "クリスマスナズナ"
+    ],
+    "element": "ventus"
   }
 ]

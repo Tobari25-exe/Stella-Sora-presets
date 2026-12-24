@@ -1,7 +1,70 @@
 [
   {
+    "id": "party_my1mgt1n_8upbtttwn0",
+    "title": "クリナズナ特化",
+    "characters": [
+      "ナズナ（聖夜）",
+      "カナーチェ",
+      "アンズ"
+    ],
+    "presets": [
+      {
+        "label": "理想形79",
+        "code": "AAAApgAAAHgAAAB7zbAgBg6sACBiAGGGwwwAtwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADFqAgQAIA="
+      },
+      {
+        "label": "安め60",
+        "code": "AAAApgAAAHgAAAB7zbAgAAusACBiAGBGYIwAtwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADFqAgQAIA="
+      }
+    ],
+    "comment": "一応。",
+    "element": "ventus"
+  },
+  {
+    "id": "party_my1m0qv8_l8n7zinax4",
+    "title": "クリナズナツ",
+    "characters": [
+      "ナズナ（聖夜）",
+      "ナツカ",
+      "アンズ"
+    ],
+    "presets": [
+      {
+        "label": "理想形89",
+        "code": "AAAApgAAAIUAAAB7zbAgBg4wAG3sA2GGwwwAtwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADFqAAYAIA="
+      },
+      {
+        "label": "安め64",
+        "code": "AAAApgAAAIUAAAB7zbAgAAswAElsAGBGYIwAtwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADFqAAYAIA="
+      }
+    ],
+    "comment": "エレノア未所持用。\nアンズの攻撃力系素質6とかナツカの6必須以外上げるよりはアシスト効果優先で。",
+    "element": "ventus"
+  },
+  {
+    "id": "party_my1lqdla_vekkak5p3p",
+    "title": "クリナズ＆エレノア",
+    "characters": [
+      "ナズナ（聖夜）",
+      "エレノア",
+      "アンズ"
+    ],
+    "presets": [
+      {
+        "label": "理想形88",
+        "code": "AAAApgAAAIkAAAB7zbAgBg7FmAMMAGGGwwwAtwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADFqAwgAIA="
+      },
+      {
+        "label": "安め63",
+        "code": "AAAApgAAAIkAAAB7zbAgAAvDiAMGAGBGYIwAtwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADFqAwgAIA="
+      }
+    ],
+    "comment": "聖夜ナズナ実装時点最適。\nアンズの攻撃力系素質6よりはアシスト効果優先で。",
+    "element": "ventus"
+  },
+  {
     "id": "party_mxt8p9p3_7v1dzpien7",
-    "title": "地印の相方",
+    "title": "星4スグハ",
     "characters": [
       "テレサ",
       "コゼット",
