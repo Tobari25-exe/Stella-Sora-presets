@@ -7,6 +7,7 @@
   <meta name="description" content="ステラソラの編成とプリセットコード一覧">
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./badges.css">
   <title>編成一覧 | ステラソラ</title>
   <script src="./analytics-config.js" defer></script>
   <script src="./analytics.js" defer></script>
@@ -29,6 +30,11 @@
         <button type="button" data-lang="ko" aria-pressed="false">한국어</button>
       </div>
     </header>
+
+    <nav class="page-tabs" aria-label="ページ切り替え">
+      <a href="./index.html" data-i18n="heading" aria-current="page">編成・プリセット一覧</a>
+      <a href="./badges.html" data-i18n="badgesNav">徽章一覧</a>
+    </nav>
 
     <section class="site-intro" aria-label="サイトのご案内" data-i18n-aria="aboutLabel">
       <div class="intro-content">
@@ -60,10 +66,10 @@
         <nav class="social-links" aria-label="SNSリンク" data-i18n-aria="socialLabel">
           <div class="social-x">
             <img class="social-icon" src="./assets/creator-icon.webp" alt="" decoding="async" width="1126" height="1147">
-            <a href="https://x.com/Tobari25_exe" target="_blank" rel="noopener noreferrer">X (Twitter) <span aria-hidden="true">↗</span></a>
+            <a href="https://x.com/Tobari25_exe" data-analytics-outbound="x" target="_blank" rel="noopener noreferrer">X (Twitter) <span aria-hidden="true">↗</span></a>
           </div>
           <div class="social-youtube">
-            <a href="https://www.youtube.com/@tobari25" target="_blank" rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a>
+            <a href="https://www.youtube.com/@tobari25" data-analytics-outbound="youtube" target="_blank" rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a>
             <span class="creator-name">常夜 帳 -Tokoyo Tobari-</span>
           </div>
         </nav>
@@ -82,6 +88,7 @@
         <span class="sr-only" data-i18n="searchLabel">編成名・キャラクター名・属性で検索</span>
         <input type="search" id="search-input" placeholder="編成名・キャラ名・属性で検索" autocomplete="off" spellcheck="false">
       </label>
+      <span id="linked-role" class="linked-role-pill" hidden></span>
       <span class="count"><strong id="count">0</strong> <span data-i18n="countUnit">件</span></span>
     </div>
     <div id="element-filter" class="element-filters" role="group" aria-label="属性で絞り込み"></div>

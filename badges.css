@@ -1,0 +1,53 @@
+.page-tabs { display:flex; gap:8px; margin: -10px 0 24px; border-bottom:1px solid var(--stroke); }
+.page-tabs a { display:inline-block; text-decoration:none; padding:11px 17px; font-size:14px; font-weight:750; color:#557d91; border-bottom:3px solid transparent; border-radius:8px 8px 0 0; }
+.page-tabs a:hover { background:#fff9; }
+.page-tabs a[aria-current="page"] { background:white; color:var(--primary); border-bottom-color:var(--primary); }
+.badge-grid { display:grid; grid-template-columns:minmax(0,1fr); gap:16px; }
+.badge-card { background:#fff; border:1px solid var(--stroke); border-radius:14px; padding:20px; display:grid; grid-template-columns:clamp(130px, 15vw, 170px) minmax(0,1fr); align-items:start; gap:24px; box-shadow:0 4px 16px #b7d7e52b; min-width:0; }
+.badge-card[data-element="aqua"] { background:#f0f9ff; border-color:#c5e6f5; }
+.badge-card[data-element="ignis"] { background:#fff7f1; border-color:#f4dbc9; }
+.badge-card[data-element="terra"] { background:#f7f0e6; border-color:#e0d0b9; }
+.badge-card[data-element="ventus"] { background:#f0fbf5; border-color:#c5e8d5; }
+.badge-card[data-element="lux"] { background:#fffbed; border-color:#efe0a8; }
+.badge-card[data-element="umbra"] { background:#f7f2fc; border-color:#e0d1ef; }
+.badge-portrait { display:flex; flex-direction:column; gap:6px; text-align:center; min-width:0; }
+.badge-photo { position:relative; min-width:0; }
+.badge-team-link { position:absolute; top:4px; left:4px; right:4px; display:flex; align-items:center; justify-content:center; min-height:32px; padding:4px 4px; background:#245d7de8; border:1px solid #ffffffd9; border-radius:6px; color:#fff; font-size:15px; font-weight:800; line-height:1.35; text-decoration:none; box-shadow:0 1px 4px #223b4b45; overflow-wrap:anywhere; }
+.badge-team-link:hover { background:#174c6a; }
+.badge-team-link:focus-visible { outline:2px solid white; outline-offset:2px; box-shadow:0 0 0 4px #287fac; }
+.badge-portrait img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:10px; display:block; border:1px solid #cddde6; }
+.badge-portrait h2 { margin:0; font-size:18px; line-height:1.4; font-weight:800; overflow-wrap:anywhere; }
+.badge-content { display:grid; gap:12px; min-width:0; }
+.badge-level-row { display:grid; grid-template-columns:58px minmax(0,1fr); align-items:start; gap:8px; min-height:39px; }
+.badge-level { padding-top:7px; font-size:18px; color:#315b74; }
+.badge-options { display:flex; flex-wrap:wrap; gap:8px; min-width:0; align-items:center; }
+.badge-option { display:inline-block; max-width:100%; font-size:18px; font-weight:700; line-height:1.4; color:#254b63; background:#fff; border:1px solid #c5deec; border-radius:6px; padding:7px 12px; overflow-wrap:anywhere; }
+.badge-unset { color:#678394; font-size:16px; padding-top:7px; }
+.badge-note { font-size:16px; line-height:1.55; color:#435e70; white-space:pre-wrap; overflow-wrap:anywhere; border-top:1px solid #cadce6; padding-top:7px; }
+@media(max-width:700px) {
+  .badge-grid { gap:12px; }
+  .badge-card { padding:13px; gap:12px; grid-template-columns:clamp(88px,26vw,125px) minmax(0,1fr); }
+  .badge-portrait h2 { font-size:16px; }
+  .badge-team-link { font-size:13px; min-height:29px; }
+  .badge-level-row { grid-template-columns:42px minmax(0,1fr); gap:4px; }
+  .badge-level { font-size:16px; }
+  .badge-options { gap:5px; }
+  .badge-option { font-size:15px; padding:5px 8px; }
+  .badge-note { font-size:14px; }
+  .page-tabs a { padding:10px 12px; font-size:13px; }
+}
+
+/* Each public card holds one registered role. */
+.badge-team-link[data-role="support"] { background:#5e4c85ee; }
+.badge-team-link[data-role="support"]:hover { background:#49376e; }
+.badge-role-section { display:grid;gap:10px;min-width:0; }
+.badge-role-title { margin:0 0 2px;font-size:20px;font-weight:800;color:#245d7d;line-height:1.35; }
+.badge-role-section[data-role="support"] .badge-role-title { color:#654e8c; }
+.build-badge-link { margin-left:auto;display:inline-block;text-align:center;line-height:1.5;min-height:40px;padding:8px 14px;border:1px solid #bfd8e8;background:#fff;border-radius:8px;color:#286f98;text-decoration:none;font-size:15px;font-weight:800; }
+.build-badge-link:hover { background:#e7f4fc; }
+.build-badge-link:focus-visible { outline:2px solid #358cbb;outline-offset:3px; }
+.linked-role-pill { flex:none;color:#245d7d;background:#e1eff9;border:1px solid #bfd8e8;border-radius:7px;padding:5px 8px;white-space:normal;font-size:12px;font-weight:800; }
+
+/* Same paragraph spacing and line wrapping as the preset intro. */
+.intro-text .badge-notice-paragraphs { margin:0 0 7px; }
+.badge-options .badge-option.is-low-priority { background:#edf1f3; border-color:#d4dce1; color:#5e6e78; }

@@ -1,0 +1,37 @@
+{
+  "ja": {
+    "intro": "個人的に目指す徽章の完成形を蓄積してるサイトです。\nあくまでも1ユーザが組んだだけのものなので、最適解という保証はありません。\nまぁそれなりに戦えるものにはなっていると思います。\n参考程度にお使いください。",
+    "notice": "徽章の内容は予告なく変更する可能性があります。\n\n指名手配想定です。\n左から優先度が高い効果。\nグレーアウト効果は優先度低め。\n\n編成によってはそのままじゃ適用できないものもあるので\nプリセと合わせて使う場合には採用されている素質を確認しながらどうぞ。",
+    "disclaimer": "※日本語以外はAI翻訳なので、間違ってるかもです。",
+    "contact": "何かご意見・ご要望あればXまで。",
+    "youtubeNotice": "Youtubeでは、指名手配のプレイ映像や\n巡遊者性能の簡単なまとめ動画などを投稿しています。\n具体的な記録や徽章についてはそっちで見れます。"
+  },
+  "en": {
+    "intro": "This site is a collection of the ideal Emblem setups I'm personally aiming for.\nThey're setups I've put together as just one player, so I can't promise they're the best possible ones.\nStill, I think they hold up reasonably well in actual play.\nFeel free to use them as a reference.",
+    "notice": "Emblem recommendations may change without prior notice.\n\nThese setups are intended for Wanted missions.\nEffects are listed in descending priority from left to right.\nGrayed-out effects are lower priority.\n\nSome recommendations may not work as-is with every team.\nWhen using them with presets, please check which talents are included in the build.",
+    "disclaimer": "※ Everything other than the Japanese text is AI-translated, so there may be mistakes.",
+    "contact": "If you have any feedback or requests, feel free to reach out on X.",
+    "youtubeNotice": "On YouTube, I share Wanted Bounty gameplay\nand short videos summarizing Trekker performance.\nYou can see the specific Records and Emblems I use there."
+  },
+  "zh-Hans": {
+    "intro": "这个网站主要用来整理我个人想要达成的纹章最终配置。\n这些搭配都只是我个人研究的，不一定是最优解。\n不过我觉得实战表现还算不错。\n大家可以拿来参考一下。",
+    "notice": "纹章配置可能随时调整，恕不另行通知。\n\n这些配置以通缉任务为前提。\n效果从左到右按优先级由高到低排列。\n灰显的效果优先级较低。\n\n有些配置可能无法直接套用到所有编队。\n与预设搭配使用时，请注意确认编队中实际采用的天赋。",
+    "disclaimer": "※ 除日语外，其他语言的内容均由 AI 翻译，可能会有不准确的地方。",
+    "contact": "如果有任何意见或需求，欢迎来 X 上找我。",
+    "youtubeNotice": "我会在 YouTube 上发布通缉任务的实战录像\n以及旅人性能的简要介绍等视频。\n具体的记录和纹章可以在那里查看。"
+  },
+  "zh-Hant": {
+    "intro": "這個網站主要用來整理我個人想要達成的紋章最終配置。\n這些搭配都只是我個人研究的，不一定是最佳配置。\n不過我覺得實戰表現還算不錯。\n歡迎大家作為參考。",
+    "notice": "紋章配置可能隨時調整，恕不另行通知。\n\n這些配置以通緝任務為前提。\n效果從左到右按優先級由高到低排列。\n灰顯的效果優先級較低。\n\n有些配置可能無法直接套用到所有編隊。\n與預設搭配使用時，請注意確認編隊中實際採用的天賦。",
+    "disclaimer": "※ 除日文外，其他語言的內容均由 AI 翻譯，可能會有不準確的地方。",
+    "contact": "如果有任何意見或需求，歡迎到 X 上找我。",
+    "youtubeNotice": "我會在 YouTube 上發布通緝任務的實戰影片\n以及旅人性能的簡要介紹等影片。\n具體的紀錄和紋章可以在那裡查看。"
+  },
+  "ko": {
+    "intro": "제가 개인적으로 목표로 하는 배지의 최종 구성을 모아 둔 사이트입니다.\n어디까지나 한 명의 유저가 직접 짠 구성이라 최적의 구성이라고 장담할 수는 없습니다.\n그래도 실전에서 어느 정도는 충분히 쓸 만하다고 생각합니다.\n가볍게 참고해 주세요.",
+    "notice": "배지 구성은 사전 안내 없이 변경될 수 있습니다.\n\n지명수배 콘텐츠를 기준으로 한 구성입니다.\n왼쪽부터 우선순위가 높은 효과입니다.\n회색으로 표시된 효과는 우선순위가 낮습니다.\n\n편성에 따라 그대로 적용하기 어려운 구성도 있습니다.\n프리셋과 함께 사용할 때는 편성에 채용된 소질을 확인해 주세요.",
+    "disclaimer": "※ 일본어를 제외한 내용은 AI로 번역했기 때문에 잘못된 부분이 있을 수 있습니다.",
+    "contact": "의견이나 요청 사항이 있으시면 X로 편하게 연락해 주세요.",
+    "youtubeNotice": "YouTube에는 지명수배 플레이 영상이나\n여행가 성능을 간단히 정리한 영상 등을 올리고 있습니다.\n구체적인 기록과 배지는 그쪽에서 확인하실 수 있습니다."
+  }
+}

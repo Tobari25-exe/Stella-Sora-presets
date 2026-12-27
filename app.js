@@ -18,7 +18,7 @@ const translations = {
     disclaimer: '※日本語以外はAI翻訳なので、間違ってるかもです。',
     contact: '何かご意見・ご要望あればXまで。',
     youtubeNotice: 'Youtubeでは、指名手配のプレイ映像や\n巡遊者性能の簡単なまとめ動画などを投稿しています。\n具体的な記録や徽章についてはそっちで見れます。',
-    heading: '編成・プリセット一覧', searchLabel: '編成名・キャラクター名・属性で検索',
+    heading: '編成・プリセット一覧', badgesNav: '徽章一覧', viewBadges: '徽章を見る', searchLabel: '編成名・キャラクター名・属性で検索',
     searchPlaceholder: '編成名・キャラ名・属性で検索', countUnit: '件',
     noBuilds: '編成はまだ登録されていません', noMatches: '一致する編成がありません',
     loadError: '編成データを読み込めませんでした', copy: 'コピー', copied: 'コピー済み',
@@ -37,7 +37,7 @@ const translations = {
     disclaimer: '※ Everything other than the Japanese text is AI-translated, so there may be mistakes.',
     contact: 'If you have any feedback or requests, feel free to reach out on X.',
     youtubeNotice: 'On YouTube, I share Wanted Bounty gameplay\nand short videos summarizing Trekker performance.\nYou can see the specific Records and Emblems I use there.',
-    heading: 'Teams & Presets', searchLabel: 'Search teams, characters or elements',
+    heading: 'Teams & Presets', badgesNav: 'Emblems', viewBadges: 'View emblems', searchLabel: 'Search teams, characters or elements',
     searchPlaceholder: 'Search teams, characters or elements', countUnit: 'teams',
     noBuilds: 'No teams available yet', noMatches: 'No matching teams',
     loadError: 'Unable to load team data', copy: 'Copy', copied: 'Copied',
@@ -56,7 +56,7 @@ const translations = {
     disclaimer: '※ 除日语外，其他语言的内容均由 AI 翻译，可能会有不准确的地方。',
     contact: '如果有任何意见或需求，欢迎来 X 上找我。',
     youtubeNotice: '我会在 YouTube 上发布通缉任务的实战录像\n以及旅人性能的简要介绍等视频。\n具体的记录和纹章可以在那里查看。',
-    heading: '队伍与预设代码', searchLabel: '搜索队伍、角色或属性',
+    heading: '队伍与预设代码', badgesNav: '纹章列表', viewBadges: '查看纹章', searchLabel: '搜索队伍、角色或属性',
     searchPlaceholder: '搜索队伍、角色或属性', countUnit: '组',
     noBuilds: '尚未添加队伍', noMatches: '没有符合条件的队伍',
     loadError: '无法加载队伍数据', copy: '复制', copied: '已复制',
@@ -75,7 +75,7 @@ const translations = {
     disclaimer: '※ 除日文外，其他語言的內容均由 AI 翻譯，可能會有不準確的地方。',
     contact: '如果有任何意見或需求，歡迎到 X 上找我。',
     youtubeNotice: '我會在 YouTube 上發布通緝任務的實戰影片\n以及旅人性能的簡要介紹等影片。\n具體的紀錄和紋章可以在那裡查看。',
-    heading: '隊伍與預設代碼', searchLabel: '搜尋隊伍、角色或屬性',
+    heading: '隊伍與預設代碼', badgesNav: '紋章列表', viewBadges: '查看紋章', searchLabel: '搜尋隊伍、角色或屬性',
     searchPlaceholder: '搜尋隊伍、角色或屬性', countUnit: '組',
     noBuilds: '尚未新增隊伍', noMatches: '找不到符合的隊伍',
     loadError: '無法載入隊伍資料', copy: '複製', copied: '已複製',
@@ -94,7 +94,7 @@ const translations = {
     disclaimer: '※ 일본어를 제외한 내용은 AI로 번역했기 때문에 잘못된 부분이 있을 수 있습니다.',
     contact: '의견이나 요청 사항이 있으시면 X로 편하게 연락해 주세요.',
     youtubeNotice: 'YouTube에는 지명수배 플레이 영상이나\n여행가 성능을 간단히 정리한 영상 등을 올리고 있습니다.\n구체적인 기록과 배지는 그쪽에서 확인하실 수 있습니다.',
-    heading: '파티 및 프리셋 목록', searchLabel: '파티 이름, 캐릭터 또는 속성 검색',
+    heading: '파티 및 프리셋 목록', badgesNav: '배지 목록', viewBadges: '배지 보기', searchLabel: '파티 이름, 캐릭터 또는 속성 검색',
     searchPlaceholder: '파티 / 캐릭터 / 속성 검색', countUnit: '개',
     noBuilds: '등록된 파티가 없습니다', noMatches: '검색 결과가 없습니다',
     loadError: '파티 데이터를 불러오지 못했습니다', copy: '복사', copied: '복사됨',
@@ -103,7 +103,7 @@ const translations = {
     pageTitle: '파티 목록 | 스텔라 소라',
   },
 };
-const state = { builds: [], characters: new Map(), elements: new Map(), notices: null, search: '', element: '', lang: 'ja', introCollapsed: false };
+const state = { builds: [], characters: new Map(), elements: new Map(), notices: null, search: '', linkedCharacter: '', linkedRole: '', element: '', lang: 'ja', introCollapsed: false };
 const noticeKeys = new Set(['intro', 'codeNotice', 'wantedNotice', 'lostRecordNotice', 'disclaimer', 'contact', 'youtubeNotice']);
 let toastTimer;
 
@@ -205,6 +205,19 @@ function buildCard(build) {
     badge.dataset.element = build.element;
     heading.append(badge);
   }
+  const emblemLink = element('a', 'build-badge-link', t('viewBadges'));
+  const [main, ...supports] = build.characters;
+  emblemLink.href = './badges.html?main=' + encodeURIComponent(main)
+    + supports.map(name => '&support=' + encodeURIComponent(name)).join('');
+  emblemLink.dataset.analyticsBadgeLink = '1';
+  emblemLink.dataset.analyticsBuildId = build.id || '';
+  emblemLink.dataset.analyticsBuildTitle = build.title;
+  emblemLink.dataset.analyticsMain = main;
+  emblemLink.dataset.analyticsSupport1 = supports[0];
+  emblemLink.dataset.analyticsSupport2 = supports[1];
+  emblemLink.dataset.analyticsElement = build.element || '';
+  emblemLink.setAttribute('aria-label', build.title + '：' + t('viewBadges'));
+  heading.append(emblemLink);
   const summary = element('div', 'build-summary');
   summary.append(heading);
   if (typeof build.comment === 'string' && build.comment.trim()) {
@@ -236,12 +249,24 @@ function render() {
   const terms = normalize(state.search).split(/\s+/).filter(Boolean);
   const matches = state.builds.filter(build => {
     if (state.element && build.element !== state.element) return false;
+    // A portrait link identifies a specific character, not substring matches
+    // against similar names, costumes or team titles.
+    if (state.linkedCharacter) {
+      if (state.linkedRole === 'main') return build.characters[0] === state.linkedCharacter;
+      if (state.linkedRole === 'support') return build.characters.slice(1).includes(state.linkedCharacter);
+      return build.characters.includes(state.linkedCharacter);
+    }
     if (!terms.length) return true;
     const values = searchable(build).map(normalize);
     return terms.every(term => values.some(value => value.includes(term)));
   });
   ui.list.replaceChildren(...matches.map(buildCard));
   ui.count.textContent = matches.length;
+  const rolePill = $('linked-role');
+  if (rolePill) {
+    rolePill.hidden = !state.linkedRole;
+    rolePill.textContent = state.linkedRole ? t(state.linkedRole === 'main' ? 'mainRole' : 'supportRole') : '';
+  }
   ui.empty.hidden = matches.length !== 0;
   ui.emptyMessage.textContent = state.builds.length ? t('noMatches') : t('noBuilds');
 }
@@ -284,6 +309,12 @@ ui.introToggle.addEventListener('click', () => {
   syncIntro();
   try { localStorage.setItem(INTRO_STORAGE_KEY, String(state.introCollapsed)); } catch { /* storage may be unavailable */ }
 });
+window.addEventListener?.('storage', event => {
+  if (event.key === INTRO_STORAGE_KEY) {
+    state.introCollapsed = event.newValue === 'true';
+    syncIntro();
+  }
+});
 function setLanguage(lang) {
   if (!translations[lang]) return;
   state.lang = lang;
@@ -299,6 +330,10 @@ function setLanguage(lang) {
   }
   syncIntro();
   ui.search.placeholder = t('searchPlaceholder');
+  if (state.linkedCharacter) {
+    state.search = nameForCharacter(state.linkedCharacter);
+    ui.search.value = state.search;
+  }
   updateElementFilter();
   for (const button of document.querySelectorAll('[data-lang]')) {
     const selected = button.dataset.lang === lang;
@@ -308,7 +343,21 @@ function setLanguage(lang) {
   try { localStorage.setItem('stella-language', lang); } catch { /* storage may be unavailable */ }
   render();
 }
-ui.search.addEventListener('input', event => { state.search = event.target.value; render(); });
+ui.search.addEventListener('input', event => {
+  // Editing or clearing the prefilled name resumes the normal search.
+  if (state.linkedCharacter) {
+    state.linkedCharacter = '';
+    state.linkedRole = '';
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.delete('character');
+      url.searchParams.delete('role');
+      window.history.replaceState(window.history.state, '', url);
+    } catch { /* history may be unavailable */ }
+  }
+  state.search = event.target.value;
+  render();
+});
 for (const button of document.querySelectorAll('[data-lang]')) {
   button.addEventListener('click', () => setLanguage(button.dataset.lang));
 }
@@ -331,6 +380,13 @@ async function initialize() {
     state.notices = notices && typeof notices === 'object' && !Array.isArray(notices) ? notices : null;
     state.builds = builds.filter(validBuild);
     state.characters = new Map(characters.filter(c => c && typeof c.name === 'string').map(c => [c.name, c]));
+    const params = window.location?.search ? new URLSearchParams(window.location.search) : null;
+    const linked = params?.get('character');
+    const role = params?.get('role');
+    if (linked && state.characters.has(linked)) {
+      state.linkedCharacter = linked;
+      state.linkedRole = ['main','support'].includes(role) ? role : '';
+    }
     let preferred = 'ja';
     try { preferred = localStorage.getItem('stella-language') || 'ja'; } catch { /* storage may be unavailable */ }
     setLanguage(translations[preferred] ? preferred : 'ja');
