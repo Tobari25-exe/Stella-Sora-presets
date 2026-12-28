@@ -8,7 +8,7 @@ const ui = {
 };
 const translations = {
   ja: {
-    elementFilter: '属性で絞り込み', mainRole: '主力', supportRole: '支援',
+    clearLinkedFilter: '絞り込みを解除', elementFilter: '属性で絞り込み', mainRole: '主力', supportRole: '支援',
     aboutLabel: 'サイトのご案内', socialLabel: 'SNSリンク',
     intro: '個人的に使っているプリセットコードを蓄積してるサイトです。\nあくまでも1ユーザが組んだだけのものなので、最適解という保証はありません。\nまぁそれなりに戦えるものにはなっていると思います。\n参考程度にお使いください。',
     codeNotice: 'プリセットコードは予告なく変更する可能性があります。',
@@ -27,7 +27,7 @@ const translations = {
     pageTitle: '編成一覧 | ステラソラ',
   },
   en: {
-    elementFilter: 'Filter by element', mainRole: 'Main', supportRole: 'Support',
+    clearLinkedFilter: 'Clear filter', elementFilter: 'Filter by element', mainRole: 'Main', supportRole: 'Support',
     aboutLabel: 'About this site', socialLabel: 'Social media links',
     intro: 'This site is a collection of preset codes I use myself.\nThey\'re teams I\'ve put together as just one player, so I can\'t promise they\'re the best possible setups.\nStill, I think they hold up reasonably well in actual play.\nFeel free to use them as a reference.',
     codeNotice: 'Preset codes may change without prior notice.',
@@ -46,7 +46,7 @@ const translations = {
     pageTitle: 'Teams | Stella Sora',
   },
   'zh-Hans': {
-    elementFilter: '按属性筛选', mainRole: '主力', supportRole: '支援',
+    clearLinkedFilter: '解除筛选', elementFilter: '按属性筛选', mainRole: '主力', supportRole: '支援',
     aboutLabel: '关于本站', socialLabel: '社交媒体',
     intro: '这个网站主要用来整理我自己平时使用的预设代码。\n这些队伍都只是我个人搭配的，不一定是最优解。\n不过我觉得实战表现还算不错。\n大家可以拿来参考一下。',
     codeNotice: '预设代码可能随时调整，恕不另行通知。',
@@ -65,7 +65,7 @@ const translations = {
     pageTitle: '队伍列表 | 星塔旅人',
   },
   'zh-Hant': {
-    elementFilter: '依屬性篩選', mainRole: '主力', supportRole: '支援',
+    clearLinkedFilter: '解除篩選', elementFilter: '依屬性篩選', mainRole: '主力', supportRole: '支援',
     aboutLabel: '關於本站', socialLabel: '社群連結',
     intro: '這個網站主要用來整理我自己平常使用的預設代碼。\n這些隊伍都只是我個人搭配的，不一定是最佳配置。\n不過我覺得實戰表現還算不錯。\n歡迎大家作為參考。',
     codeNotice: '預設代碼可能隨時調整，恕不另行通知。',
@@ -84,7 +84,7 @@ const translations = {
     pageTitle: '隊伍列表 | 星塔旅人',
   },
   ko: {
-    elementFilter: '속성별 필터', mainRole: '주력', supportRole: '지원',
+    clearLinkedFilter: '필터 해제', elementFilter: '속성별 필터', mainRole: '주력', supportRole: '지원',
     aboutLabel: '사이트 안내', socialLabel: '소셜 미디어',
     intro: '제가 평소에 사용하는 프리셋 코드를 모아 둔 사이트입니다.\n어디까지나 한 명의 유저가 직접 짠 조합이라 최적의 편성이라고 장담할 수는 없습니다.\n그래도 실전에서 어느 정도는 충분히 쓸 만하다고 생각합니다.\n가볍게 참고해 주세요.',
     codeNotice: '프리셋 코드는 사전 안내 없이 변경될 수 있습니다.',
@@ -267,6 +267,8 @@ function render() {
     rolePill.hidden = !state.linkedRole;
     rolePill.textContent = state.linkedRole ? t(state.linkedRole === 'main' ? 'mainRole' : 'supportRole') : '';
   }
+  $('linked-filter-controls').hidden = !state.linkedCharacter;
+  $('clear-linked-filter').textContent = t('clearLinkedFilter');
   ui.empty.hidden = matches.length !== 0;
   ui.emptyMessage.textContent = state.builds.length ? t('noMatches') : t('noBuilds');
 }
@@ -343,20 +345,30 @@ function setLanguage(lang) {
   try { localStorage.setItem('stella-language', lang); } catch { /* storage may be unavailable */ }
   render();
 }
+function clearLinkedFilter() {
+  if (!state.linkedCharacter) return;
+  state.linkedCharacter = '';
+  state.linkedRole = '';
+  try {
+    const url = new URL(window.location.href);
+    url.searchParams.delete('character');
+    url.searchParams.delete('role');
+    window.history.replaceState(window.history.state, '', url);
+  } catch { /* history may be unavailable */ }
+}
 ui.search.addEventListener('input', event => {
   // Editing or clearing the prefilled name resumes the normal search.
-  if (state.linkedCharacter) {
-    state.linkedCharacter = '';
-    state.linkedRole = '';
-    try {
-      const url = new URL(window.location.href);
-      url.searchParams.delete('character');
-      url.searchParams.delete('role');
-      window.history.replaceState(window.history.state, '', url);
-    } catch { /* history may be unavailable */ }
-  }
+  clearLinkedFilter();
   state.search = event.target.value;
   render();
+});
+$('clear-linked-filter').addEventListener('click', () => {
+  if (!state.linkedCharacter) return;
+  clearLinkedFilter();
+  state.search = '';
+  ui.search.value = '';
+  render();
+  ui.search.focus?.({ preventScroll: true });
 });
 for (const button of document.querySelectorAll('[data-lang]')) {
   button.addEventListener('click', () => setLanguage(button.dataset.lang));

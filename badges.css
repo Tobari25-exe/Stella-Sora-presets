@@ -47,6 +47,15 @@
 .build-badge-link:hover { background:#e7f4fc; }
 .build-badge-link:focus-visible { outline:2px solid #358cbb;outline-offset:3px; }
 .linked-role-pill { flex:none;color:#245d7d;background:#e1eff9;border:1px solid #bfd8e8;border-radius:7px;padding:5px 8px;white-space:normal;font-size:12px;font-weight:800; }
+.linked-filter-controls { display:flex;align-items:center;flex-wrap:wrap;gap:8px;min-width:0; }
+.clear-linked-filter { min-height:40px;padding:7px 12px;background:#fff;border:1px solid #92bdd3;border-radius:8px;color:#245d7d;font-size:13px;font-weight:800;line-height:1.4; }
+.clear-linked-filter:hover { background:#e1eff9;border-color:#358cbb; }
+.clear-linked-filter:focus-visible { outline:2px solid #358cbb;outline-offset:2px; }
+@media (max-width:700px) {
+  .toolbar:has(.linked-filter-controls:not([hidden])) .search-wrap { flex-basis:100%;max-width:none; }
+  .toolbar:has(.linked-filter-controls:not([hidden])) { gap:10px; }
+}
+
 
 /* Same paragraph spacing and line wrapping as the preset intro. */
 .intro-text .badge-notice-paragraphs { margin:0 0 7px; }

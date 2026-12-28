@@ -76,7 +76,10 @@
         <span class="sr-only" data-i18n="search">キャラクター名で検索</span>
         <input type="search" id="search-input" placeholder="キャラクター名で検索" autocomplete="off" spellcheck="false">
       </label>
-      <span id="linked-roster" class="linked-role-pill" hidden></span>
+      <div id="linked-filter-controls" class="linked-filter-controls" hidden>
+        <span id="linked-roster" class="linked-role-pill" hidden></span>
+        <button type="button" id="clear-linked-filter" class="clear-linked-filter" aria-controls="search-input badge-list">絞り込みを解除</button>
+      </div>
       <span class="count"><strong id="count">0</strong> <span data-i18n="unit">件</span></span>
     </div>
     <div id="element-filter" class="element-filters" role="group" aria-label="属性で絞り込み"></div>
