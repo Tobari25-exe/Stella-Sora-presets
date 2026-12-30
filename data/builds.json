@@ -1,5 +1,26 @@
 [
   {
+    "id": "party_mya6w9bd_xne9rg0exw",
+    "title": "大　喝　采",
+    "characters": [
+      "ナズナ（聖夜）",
+      "ミネルバ",
+      "アンズ"
+    ],
+    "presets": [
+      {
+        "label": "理想形82",
+        "code": "AAAApgAAAIQAAAB7zbAgBg4wAcBmCGGGwwwAtwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADFqACAAIA="
+      },
+      {
+        "label": "安め54",
+        "code": "AAAApgAAAIQAAAB7zbAgAAswAcAQAGBGYIwAtwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADFqACAAIA="
+      }
+    ],
+    "comment": "極論ミネルバは大喝采とジャストミートだけでいい。複数ヒットするなら三塁打も強い。\nカナーチェよりはスコア出るそうな。",
+    "element": "ventus"
+  },
+  {
     "id": "party_my1mgt1n_8upbtttwn0",
     "title": "クリナズナ特化",
     "characters": [
